@@ -28,6 +28,36 @@
     <!-- Newest episodes go at the top, directly below this line -->
 
     <item>
+      <title>The One Ring: The Star of the Mist – Part 2</title>
+      <description><![CDATA[Join us in Middle-earth for The Star of the Mist, our play through of the adventure from The One Ring core rules. It begins in the Prancing Pony, where Barliman sets an unlikely group of Bree-folk on the road to deal with brigands to the south. There they learn of an ancient tower in the foothills of the southern Ered Luin, where an eerie blue light shines like a star above the river mists and people have begun to disappear.
+The One Ring RPG: https://freeleaguepublishing.com/games/the-one-ring/]]></description>
+      <enclosure url="https://podcast.therpgoblin.co.uk/tor/StarOfMistEp2.mp3"
+                 length="315795283"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">rpgoblin-tor-star-of-the-mist-ep2</guid>
+      <pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
+      <itunes:duration>13157</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>true</itunes:explicit>
+    </item>
+
+    <item>
+      <title>The One Ring: The Star of the Mist – Part 1</title>
+      <description><![CDATA[Join us in Middle-earth for The Star of the Mist, our play through of the adventure from The One Ring core rules. It begins in the Prancing Pony, where Barliman sets an unlikely group of Bree-folk on the road to deal with brigands to the south. There they learn of an ancient tower in the foothills of the southern Ered Luin, where an eerie blue light shines like a star above the river mists and people have begun to disappear.
+The One Ring RPG: https://freeleaguepublishing.com/games/the-one-ring/]]></description>
+      <enclosure url="https://podcast.therpgoblin.co.uk/tor/StarOfMistEp1.mp3"
+                 length="275696396"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">rpgoblin-tor-star-of-the-mist-ep1</guid>
+      <pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
+      <itunes:duration>11486</itunes:duration>
+      <itunes:season>4</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>true</itunes:explicit>
+    </item>
+
+    <item>
       <title>Mothership: VR Dead – Part 2</title>
       <description><![CDATA[Strap in for VR Dead, our play through of the Mothership sci-fi horror adventure aboard Mergen's Watch, a deep-space astronomy station built around experimental virtual-reality technology. Trapped between a digital paradise and a derelict, failing station, the crew must escape a virtual overlord before their bodies, memories and minds are lost.
 VR Dead: https://www.tuesdayknightgames.com/products/vr-dead
