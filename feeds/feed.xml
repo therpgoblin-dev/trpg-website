@@ -28,6 +28,23 @@
     <!-- Newest episodes go at the top, directly below this line -->
 
     <item>
+      <title>Mothership: Hyperion Arrival – Part 1</title>
+      <description><![CDATA[Welcome aboard the Hyperion, a Moebius Corporation science vessel at the heart of our own three-part Mothership trilogy: Arrival, Revival and Awakening. Each story follows a different crew, at a different point in time, as they face their own space-horror nightmare aboard the ship. Only by experiencing all three will the fearful truth be revealed. In Arrival, aliens and artefacts await in deep space.
+Mothership RPG: https://www.tuesdayknightgames.com/]]></description>
+      <enclosure url="https://podcast.therpgoblin.co.uk/mothership/Hyperion%20Arrival%20-%20Episode%201.mp3"
+                 length="246205764"
+                 type="audio/mpeg"/>
+      <guid isPermaLink="false">rpgoblin-mothership-hyperion-arrival-ep1</guid>
+      <pubDate>Fri, 18 Dec 2026 18:00:00 +0000</pubDate>
+      <podcast:chapters url="https://podcast.therpgoblin.co.uk/mothership/hyperion-arrival-ep1-chapters.json"
+                        type="application/json+chapters"/>
+      <itunes:duration>10211</itunes:duration>
+      <itunes:season>5</itunes:season>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>true</itunes:explicit>
+    </item>
+
+    <item>
       <title>The One Ring: The Star of the Mist – Part 2</title>
       <description><![CDATA[Join us in Middle-earth for The Star of the Mist, our play through of the adventure from The One Ring core rules. It begins in the Prancing Pony, where Barliman sets an unlikely group of Bree-folk on the road to deal with brigands to the south. There they learn of an ancient tower in the foothills of the southern Ered Luin, where an eerie blue light shines like a star above the river mists and people have begun to disappear.
 The One Ring RPG: https://freeleaguepublishing.com/games/the-one-ring/]]></description>
